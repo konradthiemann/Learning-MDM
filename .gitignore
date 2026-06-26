@@ -1,0 +1,20 @@
+# Symfony / PHP
+/vendor/
+/var/
+.env.local
+.env.*.local
+composer.lock
+
+# Node (falls FE-Spielwiese dazukommt)
+/node_modules/
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
+
+# Lokale Lern-Artefakte, die nicht ins Repo sollen
+notes/*.jpg
+notes/*.jpeg
+notes/*.png
+notes/*.heic
